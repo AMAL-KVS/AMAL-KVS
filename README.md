@@ -13,7 +13,7 @@
       <p><b>🚀 CURRENT_LEVEL:</b> Engineering high-performance Flutter apps.</p>
       <p><b>🧬 CORE_DNA:</b> Flutter Architecture, Custom Shaders, State Management Mastery.</p>
       <p><b>🛡️ WEAPON_OF_CHOICE:</b> Dart, GoLang, Firebase, Figma.</p>
-      <p><b>📡 UPLINK:</b> <code>amalvelayudhan96@gmail.com</code></p>
+      <p><b>📡 UPLINK:</b> <code>amalkvs.info@gmail.com</code></p>
       <p align="left">
         <img src="https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge&logo=probot&logoColor=white&color=00ff41" />
         <img src="https://img.shields.io/badge/RANK-ELITE%20DEV-blueviolet?style=for-the-badge&logo=gameloft&logoColor=white" />
